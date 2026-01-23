@@ -1,0 +1,23 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: 5
+  username: osiris2
+  password: tu_password
+  host: localhost
+  port: 5433
+
+development:
+  <<: *default
+  database: osiris2_development
+
+test:
+  <<: *default
+  database: osiris2_test
+
+production:
+  <<: *default
+  database: osiris2_production
+  username: osiris2
+  password: <%= ENV['OSIRIS2_DATABASE_PASSWORD'] %>
+
