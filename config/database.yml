@@ -20,4 +20,19 @@ production:
   database: osiris2_production
   username: osiris2
   password: <%= ENV['OSIRIS2_DATABASE_PASSWORD'] %>
+  host: postgres
+  port: 5432
+
+cable:
+  <<: *default
+  database: osiris2_cable
+  username: osiris2
+  password: <%= ENV['OSIRIS2_DATABASE_PASSWORD'] %>
+  host: postgres
+  port: 5432
+
+
+
+
+
 
