@@ -31,8 +31,11 @@ cable:
   host: postgres
   port: 5432
 
-
-
-
-
+queue:
+  <<: *default
+  database: osiris2_queue
+  username: osiris2
+  password: <%= ENV['OSIRIS2_DATABASE_PASSWORD'] %>
+  host: postgres
+  port: 5432
 
